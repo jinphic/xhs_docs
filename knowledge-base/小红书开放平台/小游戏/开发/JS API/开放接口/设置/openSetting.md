@@ -1,0 +1,26 @@
+﻿---
+title: xhs.openSetting
+source_id: DO349455
+directory_id: DC392246
+update_time: 2024-11-14 11:47:48
+path: 小红书开放平台 > 小游戏 > 开发 > JS API > 开放接口 > 设置 > openSetting
+---
+
+> 以Promise风格调用： 支持
+
+调起客户端小程序设置界面，返回用户设置的操作结果。设置界面只会出现小程序已经向用户请求过的权限。
+
+## 参数
+### Object object
+|属性|类型|默认值|必填|说明|
+|----|----|----|----|----|
+|success|function||否|接口调用成功的回调函数|
+|fail|function||否|接口调用失败的回调函数|
+|complete|function||否|接口调用结束的回调函数（调用成功、失败都会执行）|
+
+
+#### object.success 回调函数
+|属性|类型|说明|
+|----|----|----|
+|errMsg|string||
+|authSetting|object|用户授权结果|

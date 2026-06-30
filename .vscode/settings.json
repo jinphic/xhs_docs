@@ -1,0 +1,18 @@
+{
+  "search.exclude": {
+    "**/.git": true,
+    "**/node_modules": true,
+    "**/scripts": false,
+    "**/CLAUDE.md": false
+  },
+  "search.useIgnoreFiles": false,
+  "search.globalSearchOptions": ["knowledge-base/小红书开放平台"],
+  "files.exclude": {
+    "**/.git": true,
+    "**/.codex": true
+  },
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": false,
+  "workbench.editor.enablePreview": false,
+  "markdown.preview.breaks": true
+}
